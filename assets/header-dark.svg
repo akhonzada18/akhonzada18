@@ -13,8 +13,7 @@
   <circle cx="712" cy="160" r="2.5" fill="#D9A84E" opacity="0.7"/>
   <circle cx="742" cy="210" r="2" fill="#D9A84E" opacity="0.5"/>
   <text x="64" y="68" fill="#8B949E" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="3.5">SOFTWARE &amp; AI ENGINEER</text>
-  <text x="60" y="166" fill="#F0F3F6" font-family="Georgia, 'Times New Roman', serif" font-size="104" letter-spacing="-2">GM</text>
-  <circle cx="257" cy="159" r="7.5" fill="#D9A84E"/>
+  <text x="60" y="166" fill="#F0F3F6" font-family="Georgia, 'Times New Roman', serif" font-size="104" letter-spacing="-2">GM<tspan fill="#D9A84E">.</tspan></text>
   <line x1="64" y1="192" x2="104" y2="192" stroke="#D9A84E" stroke-width="1.5"/>
   <text x="64" y="220" fill="#F0F3F6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2.6">GHULAM MUHAMMAD AKHONZADA</text>
   <text x="64" y="244" fill="#8B949E" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="1.4">Backend  ·  Streaming systems  ·  AI engineering</text>
