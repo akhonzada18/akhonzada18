@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="GM. Ghulam Muhammad Akhonzada, Software Engineer" src="./assets/header-light.svg" width="100%">
+  <img alt="GM. Ghulam Muhammad Akhonzada, Software and AI Engineer" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <br/><br/>
 
 *I build what happens behind the interface.*
 
-<sub>ISLAMABAD, PAKISTAN &nbsp;&nbsp;·&nbsp;&nbsp; 4+ YEARS &nbsp;&nbsp;·&nbsp;&nbsp; BACKENDS, STREAMING PLATFORMS, AI AGENTS</sub>
+<sub>ISLAMABAD, PAKISTAN &nbsp;&nbsp;·&nbsp;&nbsp; 4+ YEARS &nbsp;&nbsp;·&nbsp;&nbsp; BACKEND, STREAMING & AI ENGINEERING</sub>
 
 <br/>
 
@@ -33,7 +33,7 @@ Products I worked on at INVOTYX.
 **Roku TV, iOS & browser extensions** &nbsp;<sub>APPS</sub><br/>
 A Roku TV app, an iOS app, and extensions I built for my own daily work.
 
-**[JudgeMyIdea](https://github.com/akhonzada18/JudgeMyIdea)** &nbsp;<sub>AI AGENTS</sub><br/>
+**[JudgeMyIdea](https://github.com/akhonzada18/JudgeMyIdea)** &nbsp;<sub>AI ENGINEERING</sub><br/>
 Seven Claude agents research, fact-check and debate a product idea, then return a BUILD / DON'T BUILD verdict with sources.
 
 <br/>
