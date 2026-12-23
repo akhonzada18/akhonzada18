@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="GM. Ghulam Muhammad Akhonzada, Software Engineer">
+  <rect width="900" height="270" rx="18" fill="#0D1117"/>
+  <g fill="none" stroke="#21262D" stroke-width="1">
+    <circle cx="760" cy="135" r="96"/>
+    <ellipse cx="760" cy="135" rx="96" ry="34"/>
+    <ellipse cx="760" cy="135" rx="96" ry="68"/>
+    <ellipse cx="760" cy="135" rx="34" ry="96"/>
+    <ellipse cx="760" cy="135" rx="68" ry="96"/>
+    <line x1="664" y1="135" x2="856" y2="135"/>
+    <line x1="760" y1="39" x2="760" y2="231"/>
+  </g>
+  <circle cx="790" cy="101" r="3.5" fill="#D9A84E"/>
+  <circle cx="712" cy="160" r="2.5" fill="#D9A84E" opacity="0.7"/>
+  <circle cx="742" cy="210" r="2" fill="#D9A84E" opacity="0.5"/>
+  <text x="64" y="68" fill="#8B949E" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="3.5">SOFTWARE ENGINEER</text>
+  <text x="60" y="166" fill="#F0F3F6" font-family="Georgia, 'Times New Roman', serif" font-size="104" letter-spacing="-2">GM</text>
+  <circle cx="257" cy="159" r="7.5" fill="#D9A84E"/>
+  <line x1="64" y1="192" x2="104" y2="192" stroke="#D9A84E" stroke-width="1.5"/>
+  <text x="64" y="220" fill="#F0F3F6" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2.6">GHULAM MUHAMMAD AKHONZADA</text>
+  <text x="64" y="244" fill="#8B949E" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="1.4">Backend  ·  Streaming systems  ·  AI agents</text>
+</svg>
